@@ -21,7 +21,7 @@ A collection of Apple and NeXT themes for T3 Code on desktop and web. Each downl
 ## Installation
 
 1. Download the JSON files for your preferred themes and save them in the T3 Code themes folder. On macOS the default location is `~/.t3/userdata/themes/`.
-2. In T3 Code, open **Settings → Appearance**, choose **Dark** for **Apple //e** or **Apple //e (Amber)** and **Light** for all other themes, then select the theme by name.
+2. In T3 Code, open **Settings → Appearance** and set the mode to **Auto**, then select the theme by name. Auto lets each theme use the appearance it declares: **Dark** for **Apple //e** and **Apple //e (Amber)**, **Light** for every other theme. A fixed Light or Dark mode overrides that and the theme will not look right.
 3. If a theme is missing, check that the filename ends in `.json` and restart T3 Code.
 
 To install all themes from a local checkout on macOS, run these commands at the repository root. The copy command asks before replacing an existing file.
