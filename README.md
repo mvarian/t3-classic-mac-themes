@@ -1,24 +1,33 @@
 # Classic Mac themes for T3 Code
 
-[Mac OS 8](themes/mac-os-8.json) brings the Platinum look to T3 Code. It pairs a white conversation area with ridged title bars, beveled controls, inset text fields and lavender selections.
+Two light themes for T3 Code on desktop and web. Each download is a self-contained JSON file.
 
-## Install Mac OS 8
+| Theme | Look and feel | Download |
+| --- | --- | --- |
+| [Mac OS 7.6.1](themes/mac-os-7-6-1.json) | Striped title bars, pixel lettering, black window frames, blue selections and stippled scroll tracks | [mac-os-7-6-1.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/mac-os-7-6-1.json) |
+| [Mac OS 8](themes/mac-os-8.json) | Platinum gray panels, raised controls, inset fields and lavender selections | [mac-os-8.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/mac-os-8.json) |
 
-1. Download [mac-os-8.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/mac-os-8.json) and save it in the T3 Code themes folder. On macOS the default location is `~/.t3/userdata/themes/`.
-2. Open **Settings → Appearance** in T3 Code, select **Mac OS 8** and choose **Light**.
-3. If the theme is missing from the list, restart T3 Code and check that the filename ends in `.json`.
+## Installation
 
-From a local checkout on macOS, you can install the file with these commands. The copy command asks before replacing an existing theme.
+1. Download either or both JSON files and save them in the T3 Code themes folder. On macOS the default location is `~/.t3/userdata/themes/`.
+2. In T3 Code, open **Settings → Appearance**, choose **Light** and select **Mac OS 7.6.1** or **Mac OS 8**.
+3. If a theme is missing, check that the filename ends in `.json` and restart T3 Code.
+
+To install both from a local checkout on macOS, run these commands at the repository root. The copy command asks before replacing an existing file.
 
 ```sh
 mkdir -p "$HOME/.t3/userdata/themes"
-cp -i themes/mac-os-8.json "$HOME/.t3/userdata/themes/"
+cp -i themes/mac-os-7-6-1.json themes/mac-os-8.json "$HOME/.t3/userdata/themes/"
 ```
 
-To switch back, choose **t3-code** or another theme in Appearance.
+Switch between the themes in Appearance, or select **t3-code** to restore the default.
+
+## Typography
+
+Mac OS 7.6.1 includes [Sysfont C by Alina Sava](https://fontsarena.com/sysfont-by-alina-sava/), a pixel font inspired by Chicago. The unmodified WOFF2 font is embedded in the theme with its [SIL Open Font License](licenses/Sysfont-OFL.txt). No system font installation is needed.
+
+Both themes use local fonts such as Geneva and Monaco when available and fall back to common system fonts.
 
 ## Compatibility
-
-The theme is a single JSON file with embedded CSS. It uses locally available fonts, with fallbacks for systems without Geneva, Lucida Grande or Monaco. No fonts or images need to be downloaded separately.
 
 Some styles depend on the structure of T3 Code's interface. When reporting a visual issue, include your T3 Code version and a screenshot with private information removed.
