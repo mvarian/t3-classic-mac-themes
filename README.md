@@ -1,6 +1,6 @@
-# Classic Apple themes for T3 Code
+# Classic Apple and NeXT themes for T3 Code
 
-A collection of Apple-inspired themes for T3 Code on desktop and web. Each download is a self-contained JSON file.
+A collection of Apple and NeXT themes for T3 Code on desktop and web. Each download is a self-contained JSON file.
 
 | Theme | Look and feel | Download |
 | --- | --- | --- |
@@ -12,6 +12,7 @@ A collection of Apple-inspired themes for T3 Code on desktop and web. Each downl
 | [Apple II DeskTop](themes/apple-ii-desktop.json) | Monochrome 8-bit windows, outlined folder icons and narrow double-resolution lettering | [apple-ii-desktop.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/apple-ii-desktop.json) |
 | [System 6.0.8](themes/system-6-0-8.json) | Compact Mac styling with checkerboard borders, white-on-black selections and crisp six-line title bars | [system-6-0-8.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/system-6-0-8.json) |
 | [Newton MessagePad](themes/newton-messagepad.json) | Sage LCD, ruled note paper, note dividers and rounded ink controls | [newton-messagepad.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/newton-messagepad.json) |
+| [NeXTSTEP 3.3](themes/nextstep.json) | Slate-purple Workspace desktop, black title bars, beveled gray menus and dimpled scrollbars | [nextstep.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/nextstep.json) |
 | [Mac OS 7.6.1](themes/mac-os-7-6-1.json) | Striped title bars, pixel lettering, black window frames, blue selections and stippled scroll tracks | [mac-os-7-6-1.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/mac-os-7-6-1.json) |
 | [Mac OS 8](themes/mac-os-8.json) | Platinum gray panels, raised controls, inset fields and lavender selections | [mac-os-8.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/mac-os-8.json) |
 | [Mac OS 9](themes/mac-os-9.json) | Platinum bevels, an indigo desktop, lavender selections and ridged scroll thumbs | [mac-os-9.json](https://raw.githubusercontent.com/mvarian/t3-classic-mac-themes/main/themes/mac-os-9.json) |
